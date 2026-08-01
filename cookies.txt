@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+f8beta2.ink	TRUE	/	FALSE	1999999999	__cf_bm	pFpulru9bkJmsiaa1Q0oU7qWAKuWeE0fQuWd.0ly420-1785505312.9405067-1.0.1.1-917Zmf7p1_wkHTgeoeXAZPdVBO3N_oIsQAICNmnAU2_o4Ki82AZfj5TCtH4t491ntcAN8ZIVmy5w1E7TeCV5UR4au7kSUhxQQoK0DPTYiQUSgB4aAkJTzuCKYTQ8.raC
+f8beta2.ink	TRUE	/	FALSE	1999999999	SameSite	None
+

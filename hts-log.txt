@@ -1,0 +1,42 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 31 Jul 2026 21:41:49 at https://f8bet12.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://f8bet12.com/ -O1 "C:\webhtml\f8betv2" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:42:57	Error: 	"Not Found" (404) at link https://traveljetter.in/assets/banner-01.png (from https://f8bet12.com/)
+21:43:12	Warning: 	Retry after error -5 (Unable to get server's address: No such host is known. ) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/4e5927465d137f38ae11bbab32153658.png (from https://f8bet12.com/)
+21:43:12	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/47b3d6bb44afdd817b6fc2a0a66cd1aa.png (from https://f8bet12.com/)
+21:43:12	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/088740c399764deeda2560381b2d8cd5.png (from https://f8bet12.com/)
+21:43:12	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/c975ce992a2f1275706df932632b98c0.png (from https://f8bet12.com/)
+21:43:12	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/4ecb031c46f459b9b3cde681a1008776.png (from https://f8bet12.com/)
+21:43:12	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/76db61b2a7f5b33743af632dd0e6e3eb.png (from https://f8bet12.com/)
+21:43:12	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/a827bb79f73cd76e4b1dee6bbef5cf6e.png (from https://f8bet12.com/css/style.css)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/ab644b8e75acf74ad2d6b6ec2a08acd7.png (from https://f8bet12.com/css/style.css)
+21:43:13	Error: 	"Not Found" (404) at link https://f8bet12.com/css/~@assets/images/shared/header/header_top_bg.jpg (from https://f8bet12.com/css/style.css)
+21:43:13	Error: 	"Not Found" (404) at link https://f8bet12.com/css/~@assets/images/shared/header/header_bottom_bg.jpg (from https://f8bet12.com/css/style.css)
+21:43:13	Error: 	"Not Found" (404) at link https://f8bet12.com/css/~@assets/images/shared/header/logo.png (from https://f8bet12.com/css/style.css)
+21:43:13	Error: 	"Not Found" (404) at link https://f8bet12.com/css/~@assets/images/shared/header/partner-ad.gif (from https://f8bet12.com/css/style.css)
+21:43:13	Error: 	"Not Found" (404) at link https://f8bet12.com/css/~@assets/images/shared/header/freeplay.png (from https://f8bet12.com/css/style.css)
+21:43:13	Error: 	"Not Found" (404) at link https://f8bet12.com/css/~@assets/images/shared/header/68k.gif (from https://f8bet12.com/css/style.css)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/4e5927465d137f38ae11bbab32153658.png (from https://f8bet12.com/)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/47b3d6bb44afdd817b6fc2a0a66cd1aa.png (from https://f8bet12.com/)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/088740c399764deeda2560381b2d8cd5.png (from https://f8bet12.com/)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/c975ce992a2f1275706df932632b98c0.png (from https://f8bet12.com/)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/4ecb031c46f459b9b3cde681a1008776.png (from https://f8bet12.com/)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/76db61b2a7f5b33743af632dd0e6e3eb.png (from https://f8bet12.com/)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/a827bb79f73cd76e4b1dee6bbef5cf6e.png (from https://f8bet12.com/css/style.css)
+21:43:13	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/ab644b8e75acf74ad2d6b6ec2a08acd7.png (from https://f8bet12.com/css/style.css)
+21:43:13	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/4e5927465d137f38ae11bbab32153658.png (from https://f8bet12.com/)
+21:43:13	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/47b3d6bb44afdd817b6fc2a0a66cd1aa.png (from https://f8bet12.com/)
+21:43:13	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/088740c399764deeda2560381b2d8cd5.png (from https://f8bet12.com/)
+21:43:13	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/c975ce992a2f1275706df932632b98c0.png (from https://f8bet12.com/)
+21:43:13	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/4ecb031c46f459b9b3cde681a1008776.png (from https://f8bet12.com/)
+21:43:13	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/76db61b2a7f5b33743af632dd0e6e3eb.png (from https://f8bet12.com/)
+21:43:13	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/a827bb79f73cd76e4b1dee6bbef5cf6e.png (from https://f8bet12.com/css/style.css)
+21:43:13	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://q7sm4r.katawee.net/system-requirement/Web.PortalNew/UK255-01/e0e28cc470/images/ab644b8e75acf74ad2d6b6ec2a08acd7.png (from https://f8bet12.com/css/style.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 23 seconds : 64 links scanned, 32 files written (8561110 bytes overall) [8535507 bytes received at 102837 bytes/sec], 181985 bytes transferred using HTTP compression in 7 files, ratio 42%, 2.1 requests per connection
+(15 errors, 16 warnings, 0 messages)
